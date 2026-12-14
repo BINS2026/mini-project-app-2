@@ -29,10 +29,10 @@ npm run dev
 ## Screenshots
 
 ### Product Listing
-![Product Listing Page](./screenshots/listing.png)
+![Product Listing Page](./screenshots/ProductListPage.png)
 
 ### Product Detail
-![Product Detail Page](./screenshots/detail.png)
+![Product Detail Page](./screenshots/ProductDetailPage.png)
 
 ### Shopping Cart
-![Shopping Cart Page](./screenshots/cart.png)
+![Shopping Cart Page](./screenshots/CartPage.png)
